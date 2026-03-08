@@ -1,0 +1,2 @@
+fold,param_nx,param_ny,param_kx,param_ky,param_lam,param_robust,param_density,RMSE,MAE,R2,MaxAbs,fit_time,pred_time
+3.0,30.0,30.0,3.0,3.0,0.001,1.0,1.0,8.0088177261165,5.276616312834608,0.2879151799937364,82.31751471159653,0.5431133402511478,0.08158771991729737

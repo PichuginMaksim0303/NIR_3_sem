@@ -1,0 +1,17 @@
+{
+  "method": "BSpline",
+  "param_nx": 36,
+  "param_ny": 36,
+  "param_kx": 3,
+  "param_ky": 3,
+  "param_lam": 0.0001,
+  "param_reg": "laplacian",
+  "param_knots": "quantile",
+  "param_robust": true,
+  "param_density": true,
+  "RMSE": 6.284184271298745,
+  "MAE": 4.270441024186355,
+  "R2": 0.5617549920816198,
+  "MaxAbs": 47.16897052753552,
+  "fit_time": 0.7615523999556899
+}

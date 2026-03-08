@@ -1,0 +1,17 @@
+{
+  "method": "BSpline",
+  "param_nx": 30,
+  "param_ny": 30,
+  "param_kx": 3,
+  "param_ky": 3,
+  "param_lam": 0.001,
+  "param_reg": "identity",
+  "param_knots": "uniform",
+  "param_robust": false,
+  "param_density": false,
+  "RMSE": 6.420751345564088,
+  "MAE": 4.981200548652187,
+  "R2": 0.55634739459466,
+  "MaxAbs": 34.518630687995284,
+  "fit_time": 0.6446727998554707
+}

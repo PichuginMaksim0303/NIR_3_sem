@@ -1,0 +1,18 @@
+{
+  "input": "data/dc_5.ply",
+  "method": "bspline",
+  "parameters": {
+    "nx": 36,
+    "ny": 36,
+    "kx": 3,
+    "ky": 3,
+    "lam": 0.0001,
+    "reg": "laplacian",
+    "knots": "quantile",
+    "robust": true,
+    "density": true
+  },
+  "grid": 200,
+  "mesh": true,
+  "export_obj": true
+}
